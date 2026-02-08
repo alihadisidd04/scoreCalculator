@@ -1,0 +1,99 @@
+/* src/app/scorer.module.css */
+.container {
+    width: 100%;
+    max-width: 400px;
+    /* Mobile size */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* The Scoreboard Card */
+.scoreboard {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #333;
+}
+
+.scoreMain {
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.wickets {
+    font-size: 30px;
+    color: #888;
+}
+
+.stats p {
+    margin: 5px 0;
+    text-align: right;
+}
+
+.overs {
+    font-size: 30px;
+    color: #4ade80;
+    /* Green */
+    font-family: monospace;
+}
+
+/* The Buttons Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 buttons per row */
+    gap: 10px;
+}
+
+.btn {
+    height: 70px;
+    font-size: 24px;
+    border-radius: 12px;
+    background-color: #333;
+    color: white;
+    transition: transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.95);
+    /* Click effect */
+}
+
+/* Special Colors */
+.btnWide,
+.btnNb {
+    color: #fbbf24;
+    /* Yellow */
+}
+
+.btnOut {
+    background-color: #450a0a;
+    color: #f87171;
+    /* Red */
+    border: 1px solid #f87171;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.controlBtn {
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: #444;
+    color: #ccc;
+}
+
+.reset {
+    color: #f87171;
+}
